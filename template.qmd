@@ -1,0 +1,11 @@
+---
+title: "rwwwtheme: a Quarto website theme"
+subtitle: "purple glass"
+format:
+  html: 
+    theme: 
+      - cosmo
+      - css/custom.scss
+author: Robert W. Walker
+date: last-modified
+---
